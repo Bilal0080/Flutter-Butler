@@ -1,0 +1,5 @@
+{
+  "name": "Flutter Butler",
+  "description": "An intelligent AI assistant specialized in building full-stack applications with Flutter and Serverpod. Get instant code generation, architectural advice, and debugging help.",
+  "requestFramePermissions": []
+}
